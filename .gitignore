@@ -1,0 +1,13 @@
+# Prevent leaking credentials or editor junk
+.vscode/sftp.json
+# Logs and dependencies
+node_modules/
+*.log
+npm-debug.log*
+yarn-error.log*
+# Env files
+.env
+.env.*
+# Build artifacts
+dist/
+coverage/

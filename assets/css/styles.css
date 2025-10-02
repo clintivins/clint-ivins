@@ -1,0 +1,7 @@
+body { font-family: system-ui, Arial, sans-serif; margin:0; padding:0; background:#121212; color:#eee; }
+header, footer { background:#1e1e1e; padding:1.25rem 2rem; }
+h1 { margin:0; font-size:1.9rem; }
+main { padding:2rem; line-height:1.5; }
+footer { text-align:center; font-size:0.85rem; opacity:0.8; }
+a { color:#66c0ff; }
+#status { margin-top:1.5rem; padding:1rem; background:#1d2630; border:1px solid #2d3b49; border-radius:6px; }
